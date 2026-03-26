@@ -31,7 +31,15 @@ yarn-error.*
 *.pem
 
 # local env files
+.env
+.env*
 .env*.local
+
+# Sensitive keys and notes
+twilio_2FA_recovery_code.txt
+*.txt
+Initial_context.txt
+implementation_plan.md
 
 # typescript
 *.tsbuildinfo
